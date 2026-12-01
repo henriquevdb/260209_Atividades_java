@@ -25,3 +25,31 @@ Siga o seguinte roteiro:
     Execute o programa e veja o resultado: java SeuNome
     Se necessário faça alterações no programa até obter o resultado
     Envie os arquivos SeuNome.java e SeuNome.class
+
+Abra a IDE Java (Eclipse), crie um novo projeto e adicione os seguintes programas:
+
+1 - Crie um programa Java que exiba a seguinte mensagem no console:
+     
+     Olá, Mundo! Bem-vindo à programação em Java.
+
+2 - Crie um programa que exiba 3 mensagens diferentes sobre a linguagem Java:
+    
+     Java é uma linguagem de programação.
+     Java é orientada a objetos.
+     Java é amplamente utilizada para desenvolvimento web, desktop e mobile.
+
+3 - Crie um programa que exiba 5 mensagens motivacionais:
+     Exemplo:
+           O sucesso é a soma de pequenos esforços repetidos diariamente.
+
+4 - Escreva um programa para exibir a mensagem formatada corretamente, incluindo .
+
+      Nome:     Dionísio
+      Idade:    16 anos
+      Cidade:   São Bento do Sul/SC
+
+5 - Crie um código para exibir 3 pequenas artes ASCII no console. Por exemplo, rosto, animais ou objetos.
+
+       ^_^
+      (o.o)
+       (")(")
